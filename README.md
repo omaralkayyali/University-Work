@@ -18,7 +18,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/github/last-commit/omaralkayyali/University-Work?style=flat-square&label=Last%20commit&color=7B1FA2&labelColor=0F0F13" alt="Last commit" />
-  <img src="https://img.shields.io/github/languages/top/omaralkayyali/University-Work?style=flat-square&color=1E3A8A&labelColor=0F0F13" alt="Top language" />
+  <img src="https://img.shields.io/badge/Courses-7-1E3A8A?style=flat-square&labelColor=0F0F13" alt="7 courses" />
   <img src="https://img.shields.io/github/repo-size/omaralkayyali/University-Work?style=flat-square&label=Size&color=D32F2F&labelColor=0F0F13" alt="Repo size" />
   <img src="https://img.shields.io/badge/University-ZUJ%20%F0%9F%87%AF%F0%9F%87%B4-A1A1AA?style=flat-square&labelColor=0F0F13" alt="Al-Zaytoonah University of Jordan" />
 </p>
@@ -150,30 +150,23 @@ University-Work/
 <!-- ══════════════════════════════ HOW TO RUN ══════════════════════════════ -->
 <img src="./.github/assets/title-run.png" alt="How to Run" width="100%" />
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <b>☕ Java</b> &nbsp;<sub>(JDK 8+)</sub>
+**☕ Java** &nbsp;<sub>(JDK 8+)</sub>
 
 ```bash
 cd Al-Zaytoonah-Java-OOP/Official-Exams/01-Midterm-Exam-Elevator
 javac *.java
 java ElevatorSystem
 ```
-<sub>Folders with <code>nbproject/</code> open directly in <b>NetBeans</b>.</sub>
-    </td>
-    <td width="50%" valign="top">
-      <b>🐘 PHP + MySQL</b> &nbsp;<sub>(XAMPP)</sub>
 
-```text
-1. Copy the lab folder into  xampp/htdocs/
-2. Import the .sql file in phpMyAdmin
-3. Open  http://localhost/<folder>/
-```
-<sub>SQL course files run in <b>Oracle SQL Developer</b> or <b>Oracle Live SQL</b>.</sub>
-    </td>
-  </tr>
-</table>
+<sub>Folders with <code>nbproject/</code> open directly in <b>NetBeans</b>.</sub>
+
+**🐘 PHP + MySQL** &nbsp;<sub>(XAMPP)</sub>
+
+1. Copy the lab folder into `xampp/htdocs/`
+2. Import the lab's `.sql` file in **phpMyAdmin**
+3. Open `http://localhost/<folder>/`
+
+**🗄️ Oracle SQL** — run the course files in **Oracle SQL Developer** or **Oracle Live SQL**.
 
 > [!NOTE]
 > Shared for learning and reference. If you're a student on the same course, use it to understand the ideas — not to submit as your own work.
@@ -184,7 +177,7 @@ java ElevatorSystem
 
 <p align="center">
   Found this useful? Leave a ⭐ — and feel free to reach out.<br />
-  <sub>إذا استفدت من المستودع لا تنسَ النجمة ⭐ — وأهلاً فيك تتواصل معي.</sub>
+  <sub dir="rtl">إذا استفدت من المستودع لا تنسَ النجمة ⭐ — وأهلاً فيك تتواصل معي</sub>
 </p>
 
 <p align="center">
